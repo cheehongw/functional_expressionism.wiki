@@ -15,7 +15,7 @@
    * Overview
    * Frontend Features
    * Backend Features
-   * Roadmap
+   * [Roadmap Ahead](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#roadmap-ahead)
 
 * Frameworks and Technologies
    * Frontend web app
