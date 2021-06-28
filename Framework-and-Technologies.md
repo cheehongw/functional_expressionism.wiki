@@ -1,5 +1,5 @@
 We aim to develop a mobile-friendly web app by adhering to 
-(progressive web application guidelines.)[https://en.wikipedia.org/wiki/Progressive_web_application]
+[progressive web application guidelines.](https://en.wikipedia.org/wiki/Progressive_web_application)
 
 <img src="https://miro.medium.com/max/2800/0*QrGJeWvArCjF2BuV.jpg" width="300"/>
 
