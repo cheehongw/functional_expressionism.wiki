@@ -12,10 +12,10 @@
   * [Walkthrough](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#walkthrough-of-web-app)
 
 * Features
-   * Rationale for features
-   * Core feature set
-   * Unimplemented features and Roadmap
-   * Dropped features
+   * Overview
+   * Frontend Features
+   * Backend Features
+   * Roadmap
 
 * Frameworks and Technologies
    * Frontend web app
