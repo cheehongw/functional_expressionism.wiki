@@ -8,4 +8,23 @@
 
 ## Milestone 2
 * [Background](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2)
-* [Authentication v2](https://github.com/cheehongw/functional_expressionism/wiki/Authentication-v2)
+* Prototype
+  * Walkthrough
+
+* Features
+   * Rationale for features
+   * Core feature set
+   * Unimplemented features and Roadmap
+   * Dropped features
+
+* Frameworks and Technologies
+   * Frontend web app
+   * Backend API
+
+* Software Engineering Practices
+
+* Testing
+   * [Authentication v2](https://github.com/cheehongw/functional_expressionism/wiki/Authentication-v2)
+
+* Problems encountered
+* Project Log
