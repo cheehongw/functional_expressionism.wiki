@@ -1,5 +1,5 @@
-Welcome to the functional_expressionism wiki!
-Link to the two repositories:
+# Welcome to the functional_expressionism wiki! :tada:
+<br><br>Link to the two repositories:
 
 >Frontend: https://github.com/cheehongw/functional_expressionism
 >
