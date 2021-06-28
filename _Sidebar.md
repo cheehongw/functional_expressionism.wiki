@@ -7,9 +7,9 @@
   * [Walkthrough](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#walkthrough-of-web-app)
 
 * [Features](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#features)
-   * Overview
-   * Frontend Features
-   * Backend Features
+   * [Overview](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#overview-of-features)
+   * [Frontend Features](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#frontend-features)
+   * [Backend Features](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#backend-features)
    * [Roadmap Ahead](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#roadmap-ahead)
 
 * Frameworks and Technologies
