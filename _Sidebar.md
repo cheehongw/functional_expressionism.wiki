@@ -23,7 +23,7 @@
 
 * Testing
    * [Authentication v2](https://github.com/cheehongw/functional_expressionism/wiki/Authentication-v2)
-
+   * [I'm feeling lucky](https://github.com/cheehongw/functional_expressionism/wiki/I'm-Feeling-Lucky)
 * [Problems encountered](https://github.com/cheehongw/functional_expressionism/wiki/Problems-encountered.)
 * [Project Log](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#project-log)
 
