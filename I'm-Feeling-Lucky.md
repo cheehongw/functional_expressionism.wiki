@@ -1,3 +1,7 @@
+Suggestion page :four_leaf_clover: 
+====================================
+This page includes a Tinder-like system where user get recommended with cards each contain a dish in NUS. The user will either swipe left to indicate their dislike or swipe right for their like/partial like 
+
 | Action | Expected Result | Result |
 | ------ | --------------- | :-------:|
 | User swipes right | The cards retain in the recommendation card deck | :heavy_check_mark: |
