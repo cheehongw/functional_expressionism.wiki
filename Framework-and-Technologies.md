@@ -17,4 +17,5 @@ We will rely on firebase for the authentication service to provide the frontend 
 
 We are using NodeJS server with ExpressJS web framework to expose a set of frontend agnostic API endpoints. These endpoints can be used to query and send data to the mongoDB database. 
 
+### Reason for frontend agnostic backend
 The choice to separate the frontend and backend makes development more modular and easier to handle. Moreover, the backend API can still serve the NUS community if anyone decides to access a list of NUS foodstalls.
