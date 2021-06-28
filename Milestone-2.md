@@ -191,4 +191,6 @@ Week | Development plan
 12 July - 19 July| <ol> <li> Code Review </li> <li> Implement Review system</li> <li> User Tests</li> </ol>
 20 July - 25 July |<ol> <li> Code Review </li> <li> Integration & unit testing </li> </ol>
 
+# Project Log
+
  
