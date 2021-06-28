@@ -1,5 +1,5 @@
-Overall
-=======
+Overview
+========
 This section will describe how the overall system was designed, while the subsequent sections will outline the designs of each subcomponent in the system, their details and the rationales for structuring the system in the way it is designed.
 
 ## Overall System Integration
