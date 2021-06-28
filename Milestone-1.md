@@ -1,23 +1,16 @@
 # Overview
 
-# 1. Introduction
+# 1. Background
 
-## 1.1. Proposed Level of Achievement:
-
-Apollo 11
-
-## 1.2. Motivation 
 Everyday, I ask myself, “what should I eat for lunch?”. I could eat the same thing I had yesterday, but eating the same kind of food is boring. 
-Searching on google yields no useful results, and only serves to remind myself that I have had similar lunchtime crises in the past. If only there was an app to help me decide on what to eat every day. 
-Also, why is there not a record of the various menus somewhere to help us decide what to eat?
+Searching on google yields no useful results, and only serves to remind myself that I have had similar lunchtime crises in the past. If only there was an app to help me decide on what to eat every day. Also, why is there not a record of the various menus somewhere to help us decide what to eat?
 
-## 1.3. Aim 
-We hope to help make informed choices on what to eat in NUS quick and easy by consolidating all the information into an easy to use app.
+As such, we hope to help make informed choices on what to eat in NUS quick and easy by consolidating all the information into an easy to use app.
 
-## 1.4 Project scope
+## 1.2. Project scope
 A platform for NUS Students to look for dishes in NUS stalls and getting recommendations for food in NUS.
 
-## 1.5. User Stories
+## 1.3. User Stories
 
 Must have: 3/3
 
