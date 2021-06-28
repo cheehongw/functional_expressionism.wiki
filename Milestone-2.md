@@ -11,7 +11,7 @@ As such, TinFood aims to provide detailed information about each F&B stall in NU
 
 ### ⚠️ Project difficulties ⚠️
 
-In Milestone 2, we had originally planned to implement many features, but we either failed to realise them, or had to reconsider the feasibility of these features. [We elaborate further on the difficulties faced in this section here.](#)
+In Milestone 2, we had originally planned to implement many features, but we either failed to realise them, or had to reconsider the feasibility of these features. [We elaborate further on the difficulties faced in this section here.](https://github.com/cheehongw/functional_expressionism/wiki/Problems-encountered)
 
 # Prototype
 
