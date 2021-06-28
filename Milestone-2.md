@@ -52,15 +52,15 @@ This feature remains the core of our website. It provides the information visito
 This page aims to serve suggestions to the user when they have no idea what to each. It offers a Tinder-like layout for users to choose among a set of options presented to them.
 
 1. **A "I am feeling lucky page" - recommend the dish for the user. Users can:**
-	* Swipe right/ Click on the right arrow to move to the next recommendation.
-	* Swipe left/ Click on the left arrow to move back to the previous recommendation.
-	* _Double tap/click to confirm their choice._
+	* Swipe right/ Click on the right arrow if the user like the recommended dish.
+	* Swipe left/ Click on the left arrow if the user disliked the recommended dish.
+	* The cards swiped right will reappear until the user settle on one single choice.
 
 ### Login/Signup page
 
 Clicking on the login button on the header bar will direct users to a login/signup page. 
 
-Here, users can sign up with their own username and password or with their gmail account.
+Here, users can sign up with their own username and password or with their Google account.
 
 ### User Dashboard
 
