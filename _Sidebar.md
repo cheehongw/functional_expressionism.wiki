@@ -21,6 +21,11 @@
    * Frontend web app
    * Backend API
 
+* System Design
+   * Overview
+   * Frontend Design
+   * Backend Design
+
 * Software Engineering Practices
 
 * Testing
