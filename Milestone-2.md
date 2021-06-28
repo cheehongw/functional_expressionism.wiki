@@ -225,3 +225,5 @@ You can view the commit log of the two repos here:
 >Frontend: https://github.com/cheehongw/functional_expressionism/commits/main
 >
 >Backend: https://github.com/cheehongw/functional_expressionism-API/commits/main
+
+https://docs.google.com/document/d/1mXaDSBF8R6uzsfWHx4KxFPMLqBGlgUpy06-42EEMWZ8/edit?usp=sharing
