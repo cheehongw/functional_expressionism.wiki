@@ -23,6 +23,7 @@ Here we provide a walkthrough of the web app, and the purpose of each feature.
 
 ### Landing page
 There is no need for visitors to login to use our website, although there are extended features we intend to implement for logged in users.
+Visitors can choose between the two features available.
 
 ### Stall Information
 This feature remains the core of our website. It provides the information visitors want when they visit the website.
