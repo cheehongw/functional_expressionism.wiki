@@ -21,7 +21,7 @@ const signUpWithEmailAndPassword = () => {
 </form>
 ```
 
-But this unfortunately always return an error "The email is badly formatted" by Firebase. This is because when we call
+But this unfortunately always return an error `The email is badly formatted` by Firebase. This is because when we call
 ```javascript
 firebase.auth().createUserWithEmailAndPassword(email, password)
 ```
