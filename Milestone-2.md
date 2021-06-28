@@ -64,7 +64,7 @@ Here, users can sign up with their own username and password or with their gmail
 
 ### User Dashboard
 
-The profile page for a logged in user. A user can control their account from this page. _Other users can also view the profile of this user._
+The profile page for a logged in user. A user can control their account from this page.
 
 1. **Control account credentials**
    * Change profile pic/ display name/ password
