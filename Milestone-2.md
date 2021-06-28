@@ -194,6 +194,6 @@ Week | Development plan
 # Project Log
 You can view the commit log of the two repos here:
 
-Frontend: https://github.com/cheehongw/functional_expressionism/commits/main
-
-Backend: https://github.com/cheehongw/functional_expressionism-API/commits/main
+>Frontend: https://github.com/cheehongw/functional_expressionism/commits/main
+>
+>Backend: https://github.com/cheehongw/functional_expressionism-API/commits/main
