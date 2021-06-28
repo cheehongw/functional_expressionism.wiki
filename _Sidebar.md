@@ -15,7 +15,7 @@
    * [Roadmap Ahead](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#roadmap-ahead)
 
 * System Design
-   * Overview
+   * [Overview](https://github.com/cheehongw/functional_expressionism/wiki/Overview-System-Design)
    * Frontend Design
    * [Backend Design](https://github.com/cheehongw/functional_expressionism/wiki/Backend-System-Design)
 
