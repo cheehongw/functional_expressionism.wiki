@@ -19,7 +19,7 @@
    * Frontend Design
    * [Backend Design](https://github.com/cheehongw/functional_expressionism/wiki/Backend-System-Design)
 
-* Software Engineering Practices
+* [Software Engineering Practices](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#software-engineering-practices)
 
 * Testing
    * [Authentication v2](https://github.com/cheehongw/functional_expressionism/wiki/Authentication-v2)
