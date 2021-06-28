@@ -219,6 +219,15 @@ Week | Development plan
 12 July - 19 July| <ol> <li> Code Review </li> <li> Implement Review system</li> <li> User Tests</li> </ol>
 20 July - 25 July |<ol> <li> Code Review </li> <li> Integration & unit testing </li> </ol>
 
+
+# Software Engineering Practices
+This section outlines the tools that the team is currently employing that adheres to some of the industry best practices.
+## Git Version Control
+Git is used for version control, with the repositories being hosted on Github. The development process makes use of one single branch. Despite this, the workload allocated to both members is not related to one another thus there is low chances of conflict.
+Issues are raised in the repository to organize the priority of work and clearer allocation.
+## Code Linting
+ESLint is used to ensure that the code written adheres to the industry standard linting practices. The linting convention used is the AirBnB standard, with the default linting rules for the React components. This should help standardise the codebase, ensuring that code is neat and readable, boosting the debugging progress. Prettier is also used to take care of the code formatting
+
 # Project Log
 You can view the commit log of the two repos here:
 
