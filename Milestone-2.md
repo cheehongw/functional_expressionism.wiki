@@ -19,7 +19,8 @@ The prototype of the website can be found at:
 
 ## Walkthrough of Web App
 
-Here we provide a walkthrough of the web app, and the purpose of each feature.
+Here we provide a walkthrough of the web app, and the purpose of each feature. 
+You can just explore the prototype, but come back here if you have questions.
 
 ### Landing page
 There is no need for visitors to login to use our website, although there are extended features we intend to implement for logged in users.
