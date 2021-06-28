@@ -192,5 +192,8 @@ Week | Development plan
 20 July - 25 July |<ol> <li> Code Review </li> <li> Integration & unit testing </li> </ol>
 
 # Project Log
+You can view the commit log of the two repos here:
 
- 
+Frontend: https://github.com/cheehongw/functional_expressionism/commits/main
+
+Backend: https://github.com/cheehongw/functional_expressionism-API/commits/main
