@@ -12,9 +12,7 @@
    * [Backend Features](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#backend-features)
    * [Roadmap Ahead](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#roadmap-ahead)
 
-* Frameworks and Technologies
-   * Frontend web app
-   * Backend API
+* [Frameworks and Technologies]()
 
 * System Design
    * Overview
