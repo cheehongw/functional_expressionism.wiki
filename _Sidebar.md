@@ -9,7 +9,7 @@
 ## Milestone 2
 * [Background](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2)
 * [Prototype](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#Prototype)
-  * Walkthrough
+  * Walkthrough(https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#walkthrough-of-web-app)
 
 * Features
    * Rationale for features
