@@ -114,4 +114,5 @@ No.|Task|Date|Chee Hong (hours)|Vinh (hours)|Remarks
 7.|Development of Authentication pages (Sign in and sign up)|26-30 May|0|12|Designing the front-end sign-in and sign up page, configuring Firebase to handle authentication.
 8.|Implementing frontend routing for React web-app|29-30 May|6|0|Initialize git repo, adding support for multi page application.
 9.|Creating program flow diagram & project log|30 May|3|1|Creating the program and user flow diagram and project log to keep track of the current progress.
-Hours spent||Subtotal|68|68|Total: 136hrs
+10.|Further frontend improvements and preparation for milestone 1|31 May|7|3|Implementing more front-end React components and deployment of applications.|
+Hours spent||Subtotal|75|71|Total: 136hrs
