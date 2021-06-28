@@ -32,4 +32,4 @@
    * [Authentication v2](https://github.com/cheehongw/functional_expressionism/wiki/Authentication-v2)
 
 * Problems encountered
-* Project Log
+* [Project Log](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#project-log)
