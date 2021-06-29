@@ -2,7 +2,7 @@ In Milestone 2, we had originally planned to implement many features, but we eit
 
 ## Software design
 
-The design for the frontend application leaves much to be desired. As this was the first time that either member did any frontend implementation, the file structure and application design feels cluttered and messy. 
+The design for the frontend application leaves much to be desired. As this was the first time that either member did any frontend implementation, the file structure and application design failed to adhere to known architectural/design patterns, making development and coding feel cluttered and messy. 
 
 ## Problems with dataset
 
