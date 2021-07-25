@@ -36,6 +36,6 @@ Moreover, by separating concerns, we can pinpoint where the errors occurred with
 
 As it stands, our application contains 5 data models, which encapsulate the 5 types of data that we have: `Location`, `Stall`, `Dish`, `Likes` and `Ratings`, and how they relate to each other, as seen in the diagram above. For example, there is a one-to-many relationship from locations to stalls and from stalls to dishes. In a non-relational database, this relationship is modeled by having each dish reference one stall, and each stall referencing one location.  
 
-`Location`, `Stall`, ah`
- 
 The diagram also gives an idea of what fields are available in each model.
+
+Initially, we intended to have a `user` model that contains a `likes` and `ratedItems` field to model the relation between liked/rated items and a user. However, deep nesting is difficult to work with while using mongoose/mongoDB, and might not be the right mindset to have when using a non-relational database. 
