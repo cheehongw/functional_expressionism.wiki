@@ -77,7 +77,7 @@ The page is designed using [Material-UI](https://material-ui.com/) and the libra
 
 ## Back-end design
 
-On the backend side, the NodeJS server exposes a set of API endpoints, using ExpressJS to handle routing. Internally, the application follows a layered design, separating the HTTP layer from the service layer and then the mongoDB clusters,
+On the backend side, the NodeJS server exposes a set of API endpoints, using ExpressJS to handle routing. Internally, the application follows a layered design, separating the HTTP layer from the service layer and the mongoDB clusters.
 
 ![Backend Architecture](https://www.coreycleary.me/_next/static/media/Express-REST-API-Struc.aa7ecaa0c41dbb7344c70665a5f5e259.png)
 
@@ -108,7 +108,7 @@ In the early stages of our development, it seemed unnecessary to us to abstract 
 > ![unit-testing](https://github.com/cheehongw/functional_expressionism-API/blob/main/doc/unit%20testing.png?raw=true)
 >just run `node services/getLikeStatus.js` !
 
-For example, unit tests can be performed easily on a service function as seen above, since we can just run the js file of the function itself and `console.log()` the output. If we had combined the controllers and services, we would need to run the whole application and send mock HTTP requests to localhost (as we did previously 😔) and console log the output.
+For example, unit tests can be performed easily on a service function as seen above, since we can just run the js file of the function itself and `console.log()` the output. If we had combined the controllers and services, we would need to run the whole application and send mock HTTP requests to localhost (as we did previously 😔) to `console.log()` the output, which is time consuming and tedious.
 
 Moreover, by separating concerns, we can pinpoint where the errors occurred without having to second-guess whether it was a HTTP problem or a mongoose problem. Being able to perform unit tests easily made developing with mongoose much less stressful and improved morale considerably.
 
