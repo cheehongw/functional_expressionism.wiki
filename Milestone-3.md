@@ -1,0 +1,206 @@
+<div align="center">
+   <img src="https://i.imgur.com/YMPxU7F.png" width="150" />
+   <p><b>Milestone 3</b></p>
+   <p>Proposed level of achievement: <strong>Apollo 11</strong></p>
+</div>
+
+# Deployments
+Front-end: https://github.com/cheehongw/functional_expressionism
+
+Back-end: https://github.com/cheehongw/functional_expressionism-API
+
+The prototype of the website can be found at: https://tinfood-dev.vercel.app
+
+# System design
+This section will describe how the overall system was designed, while the subsequent sections will outline the designs of each subcomponent in the system, their details and the rationales for structuring the system in the way it is designed.
+
+## Front-end design
+<img src="https://i.imgur.com/beQnhx2.jpg" />
+
+### Landing page
+There is no need for visitors to login to use our website, although there are extended features we intend to implement for logged in users.
+Visitors can choose between the two features available.
+
+### Stall Information
+This feature remains the core of our website. It provides the information visitors want when they visit the website.
+
+1. **Locations Listing page**
+    * List of locations in NUS
+
+2. **Stall Listing page**
+    * List of stalls at a particular location
+    * Clicking on the stall will bring up a floating preview card of the stall
+		* preview card shows stall information such as opening hours, price range, halal info etc.
+		* click again to enter menu listing page
+
+3. **Stall-front page**
+
+   * Landing page associated with the stall 
+	    * Display Ratings, comments and description of the stall
+	    * Scroll down to view menu of the stall
+
+### Dish suggestion
+
+This page aims to serve suggestions to the user when they have no idea what to each. It offers a Tinder-like layout for users to choose among a set of options presented to them. Users can: 
+* Swipe right/ Click on the right arrow if the user like the recommended dish.
+* Swipe left/ Click on the left arrow if the user disliked the recommended dish.
+* The cards swiped right will reappear until the user settle on one single choice.
+
+There are 2 modes for the user to choose from
+1. **Random**: recommend 7 totally random dish for the user.
+2. **Our top picks**: recommend 7 best dish for the user according to a weightage system.
+
+
+### Login/Signup page
+
+Clicking on the login button on the header bar will direct users to a login/signup page. 
+
+Here, users can sign up with their own username and password or with their Google account.
+
+### User Dashboard
+
+The profile page for a logged in user. A user can control their account from this page.
+
+1. **Control account credentials**
+   * Change profile pic/ display name/ password
+   * Delete account
+
+2. **User interactions(⚠️ unimplemented)**
+   * Shows stall visit history
+   * Show comments and reviews made by user in timeline
+
+In the first sign in after signing up, the user will get redirected to a One-time setup page to customize their avatar and username.
+
+Navigation for both non signed in and signed in users is handled by the [React Router library](https://reactrouter.com/).
+
+The page is designed using [Material-UI](https://material-ui.com/) and the library to support the card swiping in the I'm feeling lucky page is from the [react-tinder-card library](https://www.npmjs.com/package/react-tinder-card)
+
+## Back-end design
+
+
+
+# Software Engineering Practices
+This section outlines the tools that the team is currently employing that adheres to some of the industry best practices.
+
+## Git Version Control
+Git is used for version control, with the repositories being hosted on Github. The development process makes use of one single branch. Despite this, the workload allocated to both members is not related to one another thus there is low chances of conflict.
+
+Issues are raised in the repository to organize the priority of work and clearer allocation.
+
+To manage our code properly, we utilised branching in Git. We have two working branches, Development and Production. By working on the development branch rather than the production, and pulling from the development branch, we avoid any unintended code updates to our remote production branch. The production branch does not have any error in the code and should preferably be stable.
+
+## Work assignment
+Code assignments are given on the Issue tab of the Github repository. Issues are raised and assigned to the two team members such that there is little overlap between the two, hence compartmentalize the work and improve performance. 
+
+## Code Linting
+ESLint is used to ensure that the code written adheres to the industry standard linting practices. The linting convention used is the AirBnB standard, with the default linting rules for the React components. This should help standardise the codebase, ensuring that code is neat and readable, boosting the debugging progress. Prettier is also used to take care of the code formatting
+
+## Continuous Deployment using Vercel
+We use Vercel to help deploy the newest features and bug fixes of the development branch as soon as possible. From there we performed manual testing of the features implemented and did some user testing to make alterations to the features implemented. Once the development build is build ready, we release it to the production build. Developers are able to see the changes via email.
+
+# Quality Assurance
+For Quality Assurance, we have chosen to utilise unit and manual testing. We center our testing approach to ensure that new code pushed to deployment will not break existing features.
+
+The tests are as follows
+
+## Authentication
+
+### Sign in (Login) & Forget Password
+| Action | Expected Result | Result |
+| ------ | --------------- | :-------:|
+| User attempts to log in using registered and verified email and password | Login Success | ✔️ |
+| User attempts to log in using their Google account | Login Success | ✔️ |
+| User logs in successfully | Redirect to the main page or the One-time setup page | ✔️ | 
+| User attempts to log in using unregistered email | Login Fail | ✔️ |
+| User attempts to log in using registered email but non-verified | Login Fail, Notify the user the email is not verified then Send a verification email to the registered email address | ✔️ |
+| User attempts to log in with the wrong password for the account | Login Fail | ✔️ | 
+| User attempts to log in using verified email address and correct password, and chose to persist the logged in state | The user is still logged in after they close the tab or close the browser | ✔️ |
+| User attempts to log in using verified email address and correct password, and chose not to persist the logged in state | The user is signed out after they close the tab or close the browser | ✔️ |
+| User logs in using their Google account | The user is still logged in after they close the tab or close the browser | ✔️
+| User forgets their password and typed their account email to the forget password form | A password reset email is sent which contains a link for password changing | ✔️ |
+| User can log in with a new password after password change | Login Success | ✔️ |
+| User attempts to type in non-existant email in the password forget form | An error is displayed on the screen | ✔️ |
+| Exploitative use of password reset email to spam password reset email to a email address of an existing account | Limit the number of password reset email allowed per day | ❌ |
+
+### Sign up 
+| Action | Expected Result | Result |
+| ------ | --------------- | :-------:|
+| User attempts to create an account using their email account and safe password | Sign up Success | ✔️ |
+| User attempts to create an account using their Google account | Sign up Success, redirect the user to the main page or one time | ✔️ |
+| User creates their account successfully | Send a verification email, redirect the user to the log in page | ✔️ |
+| User attempts to create an account with existing email | Sign up Fail, an error is displayed on the screen | ✔️ |
+| User attempts to create an account with weak password or no password | Sign up Fail | ✔️ |
+| User attempts to sign up using an illegal, but correct syntax email (e.g a@a.com) | Sign up Fail | ❌ |
+| User attempts to sign up using a wrong syntax email | Sign up Fail | ✔️ |
+
+### One-time Setup
+| Action | Expected Result | Result |
+| ------ | --------------- | :-------:|
+| User logs in for the first time | Redirect to One-time Setup page | ✔️ |
+| User provide a unique account username and an image for the account avatar | User is signed in, gets redirected to the main page | ✔️ |
+| User does not provide a unique username for the account | One-time Setup Fail, an error is displayed on the screen | ✔️ |
+| User does not provide an image to use as the account avatar | One-time Setup Fail, an error is displayed on the screen | ✔️ |
+| User logs in using Google account | User is logged in, does not get redirected to One-time Setup page, instead the main page | ✔️ |
+
+### Change Profile (includes Password Change, Avatar Change, Username Change and Delete Account)
+| Action | Expected Result | Result |
+| ------ | --------------- | :-------:|
+| User attempts to change their password with a safe password | User have to type the current password and the new password to a form | ✔️ |
+| User attempts to change their password with a unsafe password | Change Password Fail, an error is displayed on the screen | ✔️ |
+| User attempts to change their password but type in the wrong current password | Change Password Fail, an error is displayed on the screen | ✔️ |
+| User changes their password successfully | Redirect the user to the profile page | ✔️ |
+| User attempts to change their avatar picture and has selected an image | Change Avatar Success | ✔️ |
+| User attempts to change their avatar picture but has not selected an image | Change Avatar Fail | ✔️ |
+| User changes their avatar image successfully | Redirect the user to the profile page with the new avatar image | ✔️ |
+| User attempts to change their username with a unique username | Change Username Success| ✔️ |
+| User attempts to change their username with a invalid or existing username | Change Username Fail, an error is displayed on the screen | ✔️ |
+| User changes their username successfully | Redirect the user to the profile page with the new username | ✔️ |
+| User attempts to delete their account | User has to type their current password before deleting the account | ✔️ |
+| User attempts to delete their account using the wrong password | Delete Account Fail | ✔️ |
+| User attemps to delete a Google signed-in account | Delete Account Success | ❌ |
+| User deletes their account successfully | Redirect to the main page, signed out | ✔️ |
+| User attempts to log in using a deleted account | Log in Fail, an error is displayed on the screen | ✔️ |
+
+### User Context & Page Accessibility & Sign out
+| Action | Expected Result | Result |
+| ------ | --------------- | :-------:|
+| User signed in successfully | Information of the current signed in user (Email, Avatar Image URL, Username) is available to every component when requested by other component | ✔️ |
+| Signed in user attempts to access pages restricted to signed in users | User can access the pages | ✔️ |
+| Non signed in user attempts to access pages restricted to signed in users | User can not access the pages, instead get redirected to the login page | ✔️ |
+| Signed in user attempts to access pages not restricted to signed in users | User can access the pages | ✔️ |
+| Non signed in user attempts to access pages not restricted to signed in users | User can access the pages | ✔️ |
+| User attempts to sign out | Sign out Success | ✔️ |
+| Signed out user attempts to access pages restricted to signed in users | User can not access the pages, instead get redirected to the login page | ✔️ |
+| Signed out user attempts to go back to pages restricted to signed in users | User can not access the pages, instead get redirected to the login page | ✔️ |
+| Signed in user attempts to go to the Sign In, Sign Up and One-time setup page | Redirect to the main page | ✔️ |
+| User signing in for the first time and has not done the One-time setup page and attempts to access restricted pages to signed in users | Redirect to the One-time setup page | ✔️ |
+| User signing in, attempts to bypass the One-time setup page and go to the pages not restricted to signed in users | The user is not signed in, avatar icon on the header does not show up | ✔️ |
+| Non signed in user attempts to access the One-time setup page | User get redirected to the Login page | ✔️ |
+
+## Suggestion page
+| Action | Expected Result | Result |
+| ------ | --------------- | :-------:|
+| User swipes right | The cards retain in the recommendation card deck | :heavy_check_mark: |
+| User swipes left | The cards disappear from the recommendation card deck | :heavy_check_mark: |
+| User swipes right at the last card of the deck | If there is only one swiped right dish then a prompt will appear asking if this is the final dish choice. Else the previously swiped right cards will reappear| :heavy_check_mark: |
+| User swipes left at the last card of the deck | If there is only one swiped right card then a prompt will appear along with that card asking if this is the final dish choice. <br><br> Else if there is no swiped right card then a prompt will appear to inform that there is no suggestion available. <br><br> Else the prviously swiped right cards will reappear| :heavy_check_mark: |
+| User attempts to swipe up and down | These gestures are not registered and the card returns back in its original position | :heavy_check_mark: |
+| User swipes in valid direction | The card flies away from the screen | :heavy_check_mark: |
+| User presses on the Swipe Left button | The card flies to the left side of the screen | :heavy_check_mark: |
+| User presses on the Swipe Right button | The card flies to the right side of the screen | :heavy_check_mark: |
+| User finishes the session | Either the card which contains the chosen dish or an "apology" page appears | :heavy_check_mark: | 
+
+## Location listing page
+| Action | Expected Result | Result |
+| ------ |-----------------|---------
+User loads the page for the first time| Page loads with results displayed in default alphabetical order|✔️
+User sorts by distance, but denies browser location access| Page displays loading icon for the tooltip| ✔️
+User sorts by distance, and allows browser to access location| List sorts, and tooltips display the current distance from the user| ✔️
+User selects sorting choice from the drop down menu| Drop down menu base changes text to user choice when closed| ✔️ 
+
+
+# Project Log 
+
+
+
+
