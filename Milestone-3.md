@@ -222,7 +222,7 @@ The user should be able to securely log in and there should not exist any way to
 | Non signed in user attempts to access the One-time setup page | User get redirected to the Login page | ✔️ |
 
 ## Suggestion page
-The page should work in accordance to the design goals.
+The user should be able to get the suggestions and can use the swipe feature both by clicking the 2 buttons below the cards or swiping the screen.
 | Action | Expected Result | Result |
 | ------ | --------------- | :-------:|
 | User swipes right | The cards retain in the recommendation card deck | :heavy_check_mark: |
@@ -236,7 +236,7 @@ The page should work in accordance to the design goals.
 | User finishes the session | Either the card which contains the chosen dish or an "apology" page appears | :heavy_check_mark: | 
 
 ## Location listing page
-The page should work in accordance to the design goals.
+The user should be able to see every stalls with their respective menus in NUS with the chosen sorting order.
 | Action | Expected Result | Result |
 | ------ |-----------------|---------
 User loads the page for the first time| Page loads with results displayed in default alphabetical order|✔️
@@ -257,7 +257,13 @@ Response: System testing are carried out on the front-end side manually. Indeed,
 
 Response: We are aware of this issue. To delete a user, we need to reauthenticate the user. This is documented in this [link](https://firebase.google.com/docs/auth/web/manage-users#re-authenticate_a_user). We have to prompt the user to re-provide their sign-in credentials. Compared to email and password login in which the user only needs to retype their current password and we have enough credentials to allow account deletion, Firebase does not have any concrete documentation on how to get the credentials for reauthentication for users signed in with Firebase. Two possible solutions are either to adapt this outdated solution on [Stack Overflow](https://stackoverflow.com/questions/49564571/delete-google-or-facebook-user-from-firebase), or to create a Cloud function to support this operation. Both methods require heavy refractoring of the current code so we ultimately decided not to waste more time into resolving this issue to spend time on more important objectives.
 
-**Suggestion:** You may wish to add an objective for each test as well as images (screenshots) to show proof that the test cases passed.
+**Suggestion:** The testing documentation is great. You may wish to add an objective for each test as well as images (screenshots) to show proof that the test cases passed.
+
+Response: Thanks for the kind words! We did include the objectives for the testing this time. Images/Screenshots to show proof that the test cases passed are impossible on front-end components as there are a lot of testing criteria (especially when it comes to authentication), hence an addition of screenshots would make the document too lengthy.
+
+**Suggestion:** For README, the information is sufficient but too scattered because there are too many links to direct to. We need to open many tabs to view the information. For video, we think that the backend code is too small to see.
+
+Response: We are going to include everything in a single README page this time! We will try to rerecord the video when we are done with the documentation.
 
 # Project Log 
 
