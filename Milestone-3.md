@@ -103,12 +103,12 @@ Models| Defines the data structures and objects used in our application. This de
 
 #### Services
 
-In the early stages of our development, it seemed unnecessary to us to abstract out the service aspect from the controllers. However, the usefulness of separating the services and controllers became apparent when it came to testing. 
+In the early stages of our development, it seemed unnecessary to us to abstract out the service aspect from the controllers. However, the usefulness of separating the services and controllers became apparent when it came to testing:
 
 > ![unit-testing](https://github.com/cheehongw/functional_expressionism-API/blob/main/doc/unit%20testing.png?raw=true)
->from getLikeStatus.js
+>just run node services/getLikeStatus.js
 
-For example, unit tests can be performed easily on a service function as seen above, since we can console.log the output of the the function and running the js file itself. If we had combined the controllers and services, we would need to run the whole application and send mock HTTP requests to localhost (as we did previously 😔) and console log the output.
+For example, unit tests can be performed easily on a service function as seen above, since we can console.log the output of the the function and then running the js file itself. If we had combined the controllers and services, we would need to run the whole application and send mock HTTP requests to localhost (as we did previously 😔) and console log the output.
 
 Moreover, by separating concerns, we can pinpoint where the errors occurred without having to second-guess whether it was a HTTP problem or a mongoose problem. Being able to perform unit tests easily made developing with mongoose much less stressful and improved morale considerably.
 
