@@ -198,6 +198,9 @@ User sorts by distance, but denies browser location access| Page displays loadin
 User sorts by distance, and allows browser to access location| List sorts, and tooltips display the current distance from the user| ✔️
 User selects sorting choice from the drop down menu| Drop down menu base changes text to user choice when closed| ✔️ 
 
+# Software Security Measures
+
+# Responses to Milestone Evaluations
 
 # Project Log 
 
