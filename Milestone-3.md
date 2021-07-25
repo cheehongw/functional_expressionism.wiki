@@ -106,7 +106,7 @@ Models| Defines the data structures and objects used in our application. This de
 In the early stages of our development, it seemed unnecessary to us to abstract out the service aspect from the controllers. However, the usefulness of separating the services and controllers became apparent when it came to testing:
 
 > ![unit-testing](https://github.com/cheehongw/functional_expressionism-API/blob/main/doc/unit%20testing.png?raw=true)
->just run `node services/getLikeStatus.js` 
+>just run `node services/getLikeStatus.js` !
 
 For example, unit tests can be performed easily on a service function as seen above, since we can console.log the output of the the function and then running the js file itself. If we had combined the controllers and services, we would need to run the whole application and send mock HTTP requests to localhost (as we did previously 😔) and console log the output.
 
