@@ -1,6 +1,8 @@
 ## Wiki
 * [Home](https://github.com/cheehongw/functional_expressionism/wiki)
 
+## [Milestone 3](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3)
+
 ## [Milestone 2](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2)
 * [Background](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#Background)
 * [Prototype](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#Prototype)
