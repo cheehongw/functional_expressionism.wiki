@@ -147,6 +147,7 @@ For Quality Assurance, we have chosen to utilise unit and manual testing. We cen
 The tests are as follows
 
 ## Authentication
+The user should be able to securely log in and there should not exist any way to bypass the authentication system to reach the restricted pages for registered users.
 
 ### Sign in (Login) & Forget Password
 | Action | Expected Result | Result |
@@ -221,6 +222,7 @@ The tests are as follows
 | Non signed in user attempts to access the One-time setup page | User get redirected to the Login page | ✔️ |
 
 ## Suggestion page
+The page should work in accordance to the design goals.
 | Action | Expected Result | Result |
 | ------ | --------------- | :-------:|
 | User swipes right | The cards retain in the recommendation card deck | :heavy_check_mark: |
@@ -234,6 +236,7 @@ The tests are as follows
 | User finishes the session | Either the card which contains the chosen dish or an "apology" page appears | :heavy_check_mark: | 
 
 ## Location listing page
+The page should work in accordance to the design goals.
 | Action | Expected Result | Result |
 | ------ |-----------------|---------
 User loads the page for the first time| Page loads with results displayed in default alphabetical order|✔️
@@ -244,6 +247,17 @@ User selects sorting choice from the drop down menu| Drop down menu base changes
 # Software Security Measures
 
 # Responses to Milestone Evaluations
+We have compiled a list of suggestions from the previous milestone reviews we want to respond. We are grateful for the time spent by the other groups and our advisor to review our project. While there are a lot of interesting features suggested to enhance the user experience of our application, we do not have enough time to implement all of it. Although we did not respond to the reviews, we did take all of those into consideration when we discuss the goals in Milestone 3.
+
+**Suggestion:** The team can do system testing and come out with different kind of test cases to ensure the prototype work as intended. Also, the team can share the website link to NUS chat group to let students/staff to test out and get feedback on the user experience. 
+
+Response: System testing are carried out on the front-end side manually. Indeed, before we merge the production branch with the development one, we try to "use" every feature of the application and try to think of ways that can mess up the frontend or backend code. For the user experience, we asked our friends in NUS to give insights on how to improve the UI and how the optimal algorithm to suggest the best dish for an user would be, or how many dishes are enough to help an undecisive user decide on the dish they want today.
+
+**Problem:** Some core features have issues such as unable to change username, delete account not working as intended(When signing using google account).
+
+Response: We are aware of this issue. To delete a user, we need to reauthenticate the user. This is documented in this [link](https://firebase.google.com/docs/auth/web/manage-users#re-authenticate_a_user). We have to prompt the user to re-provide their sign-in credentials. Compared to email and password login in which the user only needs to retype their current password and we have enough credentials to allow account deletion, Firebase does not have any concrete documentation on how to get the credentials for reauthentication for users signed in with Firebase. Two possible solutions are either to adapt this outdated solution on [Stack Overflow](https://stackoverflow.com/questions/49564571/delete-google-or-facebook-user-from-firebase), or to create a Cloud function to support this operation. Both methods require heavy refractoring of the current code so we ultimately decided not to waste more time into resolving this issue to spend time on more important objectives.
+
+**Suggestion:** You may wish to add an objective for each test as well as images (screenshots) to show proof that the test cases passed.
 
 # Project Log 
 
