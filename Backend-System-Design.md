@@ -1,6 +1,6 @@
 ## Backend application design
 
-On the backend side, the NodeJS server exposes a set of API endpoints, using ExpressJS to handle routing. Internally, the application follows a layered design, separating the HTTP layer from the service layer and then the mongoDB clusters,
+On the backend side, the NodeJS server exposes a set of API endpoints, using ExpressJS to handle routing. Internally, the application follows a layered design, separating the HTTP layer from the service layer and the mongoDB clusters.
 
 ![Backend Architecture](https://www.coreycleary.me/_next/static/media/Express-REST-API-Struc.aa7ecaa0c41dbb7344c70665a5f5e259.png)
 
@@ -26,12 +26,12 @@ Models| Defines the data structures and objects used in our application. This de
 
 #### Services
 
-In the early stages of our development, it seemed unnecessary to us to abstract out the service aspect from the controllers. However, the usefulness of separating the services and controllers became apparent when it came to testing. 
+In the early stages of our development, it seemed unnecessary to us to abstract out the service aspect from the controllers. However, the usefulness of separating the services and controllers became apparent when it came to testing:
 
 > ![unit-testing](https://github.com/cheehongw/functional_expressionism-API/blob/main/doc/unit%20testing.png?raw=true)
->from getLikeStatus.js
+>just run `node services/getLikeStatus.js` !
 
-For example, unit tests can be performed easily on a service function as seen above, since we can console.log the output of the the function and running the js file itself. If we had combined the controllers and services, we would need to run the whole application and send mock HTTP requests to localhost (as we did previously 😔) and console log the output.
+For example, unit tests can be performed easily on a service function as seen above, since we can just run the js file of the function itself and `console.log()` the output. If we had combined the controllers and services, we would need to run the whole application and send mock HTTP requests to localhost (as we did previously 😔) to `console.log()` the output, which is time consuming and tedious.
 
 Moreover, by separating concerns, we can pinpoint where the errors occurred without having to second-guess whether it was a HTTP problem or a mongoose problem. Being able to perform unit tests easily made developing with mongoose much less stressful and improved morale considerably.
 
@@ -43,4 +43,4 @@ As it stands, our application contains 5 data models, which encapsulate the 5 ty
 
 The diagram also gives an idea of what fields are available in each model.
 
-Initially, we intended to have a `user` model that contains a `likes` and `ratedItems` field to model the relation between liked/rated items and a user. However, deep nesting is difficult to work with using mongoose/mongoDB, and might not be the right mindset to have when using a non-relational database. As such, we have a `Likes` and `Ratings` model with relevant fields to represent a "Like" and a "Rating", even though such things might be unnecessary in a relational database.
+Initially, we intended to have a `user` model that contains a `likes` and `ratedItems` field to model the relation between liked/rated items and a user. However, deep nesting is difficult to work with using mongoose/mongoDB, and might not be the right mindset to have when using a non-relational database. As such, we have a `Likes` and `Ratings` model with relevant fields to represent the concept of a "Like" and "Rating", even though such things might be unnecessary in a relational database.
