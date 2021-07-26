@@ -21,7 +21,21 @@ This section will describe how the overall system was designed, while the subseq
 There is no need for visitors to login to use our website, although there are extended features we intend to implement for logged in users.
 Visitors can choose between the two features available.
 
-We 
+We decided to make most of the features in our app available to guests because we want them to "try out" our application first before actually making an account to use the other, extended features. This will help the application more user friendly to guests, hence attracts more traffic.
+
+We opted for a mix of pink color (similar to Tinder), yellow and red color (color suitable for food) for the Header bar to channel the feel of a food application but displayed in a Tinder format (which explains the name Tinfood).
+
+For the header, we decided that we would include a subtitle underneath the application name to give the user a brief description of what our application does. 
+
+### Login/Signup & One-time setup page
+Clicking on the login button on the header bar will direct users to a login/signup page. 
+
+Here, users can sign up with their own username and password or with their Google account.
+
+Anticipating that most of the users registering would be directly from their Google account, we moved the Sign in with Google button on top to make it easier for users to navigate to that button. This implementation is based on our "informal" UX testing with our friends and referencing the sign in form design of big website (e.g [Reddit](https://www.reddit.com/))
+
+Also, upon the first sign in after the user succesfully created an account, they will be redirected to a One-time setup page where they can pick an avatar image and username for their account. This feature was mainly implemented to support the reviews and contribution features. By enabling the user to have an (ideally) unique user identity, this helps other user report malicious intent of individuals (mass downvoting of a particular dish, easily identify users with helpful/horrendous reviews. This also helps admins later on to ban/remove accounts with malicious intent, or to have a easier time identifying and approving edits from users with quality contributions, hence saves a lot of time.
+
 ### Stall Information
 This feature remains the core of our website. It provides the information visitors want when they visit the website.
 
@@ -40,6 +54,8 @@ This feature remains the core of our website. It provides the information visito
 	    * Display Ratings, comments and description of the stall
 	    * Scroll down to view menu of the stall
 
+This feature allows users to have a detailed list of every single dish in NUS and their respective reviews. Knowing the reviews and getting the latest image of the dish via the contribution system implemented here helps the user make more informed decision of what to eat today. The user can decide on what to eat before coming to the stall, hence saving a lot of queueing time and increasing the chance of finding a delicious dish. 
+
 ### Dish suggestion
 
 This page aims to serve suggestions to the user when they have no idea what to each. It offers a Tinder-like layout for users to choose among a set of options presented to them. Users can: 
@@ -47,16 +63,10 @@ This page aims to serve suggestions to the user when they have no idea what to e
 * Swipe left/ Click on the left arrow if the user disliked the recommended dish.
 * The cards swiped right will reappear until the user settle on one single choice.
 
+This feature is useful to people who are indecisive about what to eat by limiting the number of options of dishes to consider. 
 There are 2 modes for the user to choose from
 1. **Random**: recommend 7 totally random dish for the user.
 2. **Our top picks**: recommend 7 best dish for the user according to a weightage system.
-
-
-### Login/Signup page
-
-Clicking on the login button on the header bar will direct users to a login/signup page. 
-
-Here, users can sign up with their own username and password or with their Google account.
 
 ### User Dashboard
 
