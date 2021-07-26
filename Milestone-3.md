@@ -306,7 +306,39 @@ Response: We are going to include everything in a single README page this time! 
 Response to all the reviews not included here: Again, thank you for your time spent in reviewing our project! We have made alterations to our product and README in accordance to the reviews given.
 
 # Project Log 
+You can view the commit log of the two repos here:
 
+>Frontend: https://github.com/cheehongw/functional_expressionism/commits/main
+>
+>Backend: https://github.com/cheehongw/functional_expressionism-API/commits/main
+
+|No.|Task|Date|Chee Hong (hours)|Vinh (hours)|Remarks|
+|---|----|----|-----------------|------------|-------|
+|11.|Develop full authentication system|1 - 23 June|0|95|Implementing these pages: Sign In, Sign Up, Sign In Done, Sign Up Done, Profile, and One-time setup for user signed in for the first time to set their username and avatar image. <br><br> Adding in support for signing in using Google account. <br><br> Setting up Firebase to store images and user details. <br><br> Implementing the pages to change password, username, avatar image, and to delete account. <br><br> Creating an user context to help other components of the web application reference the data they need. <br><br> Applying basic CSS for the pages above Optimizing the performance of querying the database for username uniqueness and getting the avatar image URL. <br><br> Fixing bugs related to authentication. |
+|12.|Add frontend components headerbar, index page|1 - 7 June|13|1| |
+|13.|Code review|11 June|3|3| |
+|14.|Add components for location list view page|11 - 16 June|20|0|List component <br><br>List item component
+|15.|Add sorting for location list component|18 - 20 June|15|0|Add List sorting functionality <br><br>Implementing Geo-location API for sorting by distance <br><br>Implement visual components for sorting|
+|16.|Create backend server with NodeJS|20 - 21 June|10|0| |
+|17.|Implement data models for database|22 - 23 June|7|0| |
+|18.|Research for the I’m feeling lucky (Suggestion) page|23 - 26 June|0|20|Researched and tested the possible libraries to use for the “Tinder-like” swiping animation.|
+|19.|Initialised mongo cloud database and getters for locations and locationList|24 - 25 June|8|0|Researched and play around with the database to understand how it works|
+|20.|Design food recommendation card|26 - 27 June|0|10|Designed the card for the I’m feeling lucky page with basic CSS.|
+|21.|Data entry and image uploading + Heroku deployment|25 - 27 June|40|0|Key in data for 100+ entries, upload respective images to image hosting websites <br><br>Bulk upload data to mongoDB <br><br>Deploying app to Heroku|
+|22.|Merging components and CSS for I’m feeling lucky page| 27 - 28 June | 0 | 10 | Applied the library for the designed cards, add a dummy list to test the animations, added buttons for swiping left and right for PC users with basic CSS |
+|23.|Improve look of index page|28 June|3|1|Closes issue.|
+|24.| Routing redesign and implementing GET API endpoints for locations, stalls and dishes| 30 June - 5 July | 30 | 0 | |
+|25.| Connect Location List to backend API | 7 July | 6 | 0 | |
+|26.| Implement frontend routing between LocationList -> StallList| 9 July | 3 | 0 | |
+|27.| Refactor frontend code/ code review | 9 - 10 July | 6 | 0 | Code cleanup and improve functionality of some frontend components |
+|28.| Add loading screen for location page| 11 July | 1 | 0 | Closes issue #8 |
+|29.| Implement UI for StallList and Preview page| 13 - 15 July | 10 | 0 | Closes issues #2 #3|
+|30.| Squash bugs | 16 -17 July | 3 | 0 | |
+|31.| Implement Stall landing page| 17 July| 7 | 0 | Closes issue #4 |
+|32.| Implement routes for handling likes | 19 - 22 July | 6 | 0 | Researched and implemented authentication middleware and database design for handling likes
+|33.| Connect favorite functionality with backend | 4 | 0 | Fixed bug as well |
+|34.| Implement routes for rating system | 23 July| 3 | 0 | Much faster after implementing like system |
+|35.| Add route to GET list of likes made by user | 24-25 July | 6 | 0 | |
 
 
 
