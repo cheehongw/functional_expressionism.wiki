@@ -253,6 +253,20 @@ User selects sorting choice from the drop down menu| Drop down menu base changes
 After the prototype of Tinfood is ready, acceptance testing was conducted. The sample size for the acceptance testing is around 20, mainly composed of NUS students.
 You can view the form (and feel free to give us feedback too) at this [link](https://forms.gle/oFEbWjLRP16mHkHV8)
 
+## Backend API Tests
+
+On the backend side, we use Postman to semi-automate the testing of our API endpoints. As we discovered Postman quite late into the game, we did not have time to appreciate all of its automation features. However, the ability to save HTTP requests made it easier for us to perform checks individually on all the exposed routes. 
+
+We adopted a specification-based testing approach to ensure all the endpoints meet the expected functionality. For example, when given a certain set of inputs (defined by the endpoint, method and parameters), we would expect a certain output (status code and response body).
+
+The table below shows our API test plan.
+
+![page 1](https://github.com/cheehongw/functional_expressionism-API/blob/main/doc/testing/testing-1.png)
+![page 2](https://github.com/cheehongw/functional_expressionism-API/blob/main/doc/testing/testing-2.png)
+![page 3](https://github.com/cheehongw/functional_expressionism-API/blob/main/doc/testing/testing-3.png)
+![page 4](https://github.com/cheehongw/functional_expressionism-API/blob/main/doc/testing/testing-4.png)
+![page 5](https://github.com/cheehongw/functional_expressionism-API/blob/main/doc/testing/testing-5.png)
+
 ## Testing Limitations
 We would also like to acknowledge that there are several limitations that arise from our a testing approach
 ### Manual testing of Front-end components
