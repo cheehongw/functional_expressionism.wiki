@@ -336,7 +336,7 @@ You can view the commit log of the two repos here:
 |30.| Squash bugs | 16 -17 July | 3 | 0 | |
 |31.| Implement Stall landing page| 17 July| 7 | 0 | Closes issue #4 |
 |32.| Implement routes for handling likes | 19 - 22 July | 6 | 0 | Researched and implemented authentication middleware and database design for handling likes
-|33.| Connect favorite functionality with backend | 4 | 0 | Fixed bug as well |
+|33.| Connect favorite functionality with backend | 22 July | 4 | 0 | Fixed bug as well |
 |34.| Implement routes for rating system | 23 July| 3 | 0 | Much faster after implementing like system |
 |35.| Add route to GET list of likes made by user | 24-25 July | 6 | 0 | |
 
