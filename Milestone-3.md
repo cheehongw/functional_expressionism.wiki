@@ -63,14 +63,21 @@ This page aims to serve suggestions to the user when they have no idea what to e
 * Swipe left/ Click on the left arrow if the user disliked the recommended dish.
 * The cards swiped right will reappear until the user settle on one single choice.
 
-This feature is useful to people who are indecisive about what to eat by limiting the number of options of dishes to consider. 
 There are 2 modes for the user to choose from
 1. **Random**: recommend 7 totally random dish for the user.
 2. **Our top picks**: recommend 7 best dish for the user according to a weightage system.
 
+This feature is useful to people who are indecisive about what to eat by limiting the number of options of dishes to consider. More adventurous users can try out the random mode to get fresh recommendations, while others can use the our top picks option to get the best dishes according to a preset scoring system. 
+
+An instruction modal page is implemented to help users easily identify the functionality of this feature. From our UX testing, we found out that it is quite hard for our friends to grasp the functionality of this feature.
+
+The cards are designed such that longer dish names are split into two equal parts. This helps a lot in user experience as longer dish names either causes poor visibility of the dish (the [react-text-fit](https://github.com/malte-wessel/react-textfit) squeezes longer dish names into text that is barely readable) or the user have to scroll the page to see the entire dish if we use a fixed size for the dish name. Scrolling is bad as the swiping sensitivity is quite high hence gestures like swiping up and down to see the content of the card might cause the card to be swiped. We did prevent this by disallowing up and down swiping direction for the cards.   
+
+We decided to get rid of the review dropdown content from Milestone 2 as this is a feature only applicable to Laptop/PC devices, also opening the dropdown menu force the user to scroll the page to view the whole card, which is undesirable.
+
 ### User Dashboard
 
-The profile page for a logged in user. A user can control their account from this page.
+The profile page for a logged in user. A user can control their account from this page and view other 
 
 1. **Control account credentials**
    * Change profile pic/ display name/ password
@@ -80,7 +87,7 @@ The profile page for a logged in user. A user can control their account from thi
    * Shows stall visit history
    * Show comments and reviews made by user in timeline
 
-In the first sign in after signing up, the user will get redirected to a One-time setup page to customize their avatar and username.
+We want to enable the user to see their favorite stalls and previous reviews here.
 
 Navigation for both non signed in and signed in users is handled by the [React Router library](https://reactrouter.com/).
 
