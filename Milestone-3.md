@@ -21,6 +21,7 @@ This section will describe how the overall system was designed, while the subseq
 There is no need for visitors to login to use our website, although there are extended features we intend to implement for logged in users.
 Visitors can choose between the two features available.
 
+We 
 ### Stall Information
 This feature remains the core of our website. It provides the information visitors want when they visit the website.
 
@@ -144,110 +145,46 @@ We use Vercel to help deploy the newest features and bug fixes of the developmen
 # Quality Assurance
 For Quality Assurance, we have chosen to utilise unit and manual testing. We center our testing approach to ensure that new code pushed to deployment will not break existing features.
 
-The tests are as follows
+## Integration Testing (front-end)
 
-## Authentication
-The user should be able to securely log in and there should not exist any way to bypass the authentication system to reach the restricted pages for registered users.
+<table>
+    <thead>
+        <tr>
+            <th>Test ID</th>
+            <th>User story</th>
+            <th>Testing Objective</th>
+            <th>Steps taken</th>
+            <th>Expected results</th>
+            <th>Pass/Fail</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan=4>L1 Name</td>
+            <td rowspan=2>L2 Name A</td>
+            <td>L3 Name A</td>
+        </tr>
+        <tr>
+            <td>L3 Name B</td>
+        </tr>
+        <tr>
+            <td rowspan=2>L2 Name B</td>
+            <td>L3 Name C</td>
+        </tr>
+        <tr>
+            <td>L3 Name D</td>
+        </tr>
+    </tbody>
+</table>
 
-### Sign in (Login) & Forget Password
-| Action | Expected Result | Result |
-| ------ | --------------- | :-------:|
-| User attempts to log in using registered and verified email and password | Login Success | ✔️ |
-| User attempts to log in using their Google account | Login Success | ✔️ |
-| User logs in successfully | Redirect to the main page or the One-time setup page | ✔️ | 
-| User attempts to log in using unregistered email | Login Fail | ✔️ |
-| User attempts to log in using registered email but non-verified | Login Fail, Notify the user the email is not verified then Send a verification email to the registered email address | ✔️ |
-| User attempts to log in with the wrong password for the account | Login Fail | ✔️ | 
-| User attempts to log in using verified email address and correct password, and chose to persist the logged in state | The user is still logged in after they close the tab or close the browser | ✔️ |
-| User attempts to log in using verified email address and correct password, and chose not to persist the logged in state | The user is signed out after they close the tab or close the browser | ✔️ |
-| User logs in using their Google account | The user is still logged in after they close the tab or close the browser | ✔️
-| User forgets their password and typed their account email to the forget password form | A password reset email is sent which contains a link for password changing | ✔️ |
-| User can log in with a new password after password change | Login Success | ✔️ |
-| User attempts to type in non-existant email in the password forget form | An error is displayed on the screen | ✔️ |
-| Exploitative use of password reset email to spam password reset email to a email address of an existing account | Limit the number of password reset email allowed per day | ❌ |
-
-### Sign up 
-| Action | Expected Result | Result |
-| ------ | --------------- | :-------:|
-| User attempts to create an account using their email account and safe password | Sign up Success | ✔️ |
-| User attempts to create an account using their Google account | Sign up Success, redirect the user to the main page or one time | ✔️ |
-| User creates their account successfully | Send a verification email, redirect the user to the log in page | ✔️ |
-| User attempts to create an account with existing email | Sign up Fail, an error is displayed on the screen | ✔️ |
-| User attempts to create an account with weak password or no password | Sign up Fail | ✔️ |
-| User attempts to sign up using an illegal, but correct syntax email (e.g a@a.com) | Sign up Fail | ❌ |
-| User attempts to sign up using a wrong syntax email | Sign up Fail | ✔️ |
-
-### One-time Setup
-| Action | Expected Result | Result |
-| ------ | --------------- | :-------:|
-| User logs in for the first time | Redirect to One-time Setup page | ✔️ |
-| User provide a unique account username and an image for the account avatar | User is signed in, gets redirected to the main page | ✔️ |
-| User does not provide a unique username for the account | One-time Setup Fail, an error is displayed on the screen | ✔️ |
-| User does not provide an image to use as the account avatar | One-time Setup Fail, an error is displayed on the screen | ✔️ |
-| User logs in using Google account | User is logged in, does not get redirected to One-time Setup page, instead the main page | ✔️ |
-
-### Change Profile (includes Password Change, Avatar Change, Username Change and Delete Account)
-| Action | Expected Result | Result |
-| ------ | --------------- | :-------:|
-| User attempts to change their password with a safe password | User have to type the current password and the new password to a form | ✔️ |
-| User attempts to change their password with a unsafe password | Change Password Fail, an error is displayed on the screen | ✔️ |
-| User attempts to change their password but type in the wrong current password | Change Password Fail, an error is displayed on the screen | ✔️ |
-| User changes their password successfully | Redirect the user to the profile page | ✔️ |
-| User attempts to change their avatar picture and has selected an image | Change Avatar Success | ✔️ |
-| User attempts to change their avatar picture but has not selected an image | Change Avatar Fail | ✔️ |
-| User changes their avatar image successfully | Redirect the user to the profile page with the new avatar image | ✔️ |
-| User attempts to change their username with a unique username | Change Username Success| ✔️ |
-| User attempts to change their username with a invalid or existing username | Change Username Fail, an error is displayed on the screen | ✔️ |
-| User changes their username successfully | Redirect the user to the profile page with the new username | ✔️ |
-| User attempts to delete their account | User has to type their current password before deleting the account | ✔️ |
-| User attempts to delete their account using the wrong password | Delete Account Fail | ✔️ |
-| User attemps to delete a Google signed-in account | Delete Account Success | ❌ |
-| User deletes their account successfully | Redirect to the main page, signed out | ✔️ |
-| User attempts to log in using a deleted account | Log in Fail, an error is displayed on the screen | ✔️ |
-
-### User Context & Page Accessibility & Sign out
-| Action | Expected Result | Result |
-| ------ | --------------- | :-------:|
-| User signed in successfully | Information of the current signed in user (Email, Avatar Image URL, Username) is available to every component when requested by other component | ✔️ |
-| Signed in user attempts to access pages restricted to signed in users | User can access the pages | ✔️ |
-| Non signed in user attempts to access pages restricted to signed in users | User can not access the pages, instead get redirected to the login page | ✔️ |
-| Signed in user attempts to access pages not restricted to signed in users | User can access the pages | ✔️ |
-| Non signed in user attempts to access pages not restricted to signed in users | User can access the pages | ✔️ |
-| User attempts to sign out | Sign out Success | ✔️ |
-| Signed out user attempts to access pages restricted to signed in users | User can not access the pages, instead get redirected to the login page | ✔️ |
-| Signed out user attempts to go back to pages restricted to signed in users | User can not access the pages, instead get redirected to the login page | ✔️ |
-| Signed in user attempts to go to the Sign In, Sign Up and One-time setup page | Redirect to the main page | ✔️ |
-| User signing in for the first time and has not done the One-time setup page and attempts to access restricted pages to signed in users | Redirect to the One-time setup page | ✔️ |
-| User signing in, attempts to bypass the One-time setup page and go to the pages not restricted to signed in users | The user is not signed in, avatar icon on the header does not show up | ✔️ |
-| Non signed in user attempts to access the One-time setup page | User get redirected to the Login page | ✔️ |
-
-## Suggestion page
-The user should be able to get the suggestions and can use the swipe feature both by clicking the 2 buttons below the cards or swiping the screen.
-| Action | Expected Result | Result |
-| ------ | --------------- | :-------:|
-| User swipes right | The cards retain in the recommendation card deck | :heavy_check_mark: |
-| User swipes left | The cards disappear from the recommendation card deck | :heavy_check_mark: |
-| User swipes right at the last card of the deck | If there is only one swiped right dish then a prompt will appear asking if this is the final dish choice. Else the previously swiped right cards will reappear| :heavy_check_mark: |
-| User swipes left at the last card of the deck | If there is only one swiped right card then a prompt will appear along with that card asking if this is the final dish choice. <br><br> Else if there is no swiped right card then a prompt will appear to inform that there is no suggestion available. <br><br> Else the prviously swiped right cards will reappear| :heavy_check_mark: |
-| User attempts to swipe up and down | These gestures are not registered and the card returns back in its original position | :heavy_check_mark: |
-| User swipes in valid direction | The card flies away from the screen | :heavy_check_mark: |
-| User presses on the Swipe Left button | The card flies to the left side of the screen | :heavy_check_mark: |
-| User presses on the Swipe Right button | The card flies to the right side of the screen | :heavy_check_mark: |
-| User finishes the session | Either the card which contains the chosen dish or an "apology" page appears | :heavy_check_mark: | 
-
-## Location listing page
-The user should be able to see every stalls with their respective menus in NUS with the chosen sorting order.
-| Action | Expected Result | Result |
-| ------ |-----------------|---------
-User loads the page for the first time| Page loads with results displayed in default alphabetical order|✔️
-User sorts by distance, but denies browser location access| Page displays loading icon for the tooltip| ✔️
-User sorts by distance, and allows browser to access location| List sorts, and tooltips display the current distance from the user| ✔️
-User selects sorting choice from the drop down menu| Drop down menu base changes text to user choice when closed| ✔️ 
+## User acceptance testing
+After the prototype of Tinfood is ready, acceptance testing was conducted. The sample size for the acceptance testing is around 20, mainly composed of NUS students.
+You can view the form (and feel free to give us feedback too) at this [link](https://forms.gle/oFEbWjLRP16mHkHV8)
 
 # Software Security Measures
 
 # Responses to Milestone Evaluations
-We have compiled a list of suggestions from the previous milestone reviews we want to respond. We are grateful for the time spent by the other groups and our advisor to review our project. While there are a lot of interesting features suggested to enhance the user experience of our application, we do not have enough time to implement all of it. Although we did not respond to the reviews, we did take all of those into consideration when we discuss the goals in Milestone 3.
+We have compiled a list of suggestions from the previous milestone reviews we want to respond. We are grateful for the time spent by the other groups and our advisor to review our project. While there are a lot of interesting features suggested to enhance the user experience of our application, we do not have enough time to implement all of it. Although we did not respond to the reviews previously, we did take all of those into consideration when we discuss the goals in Milestone 3.
 
 **Suggestion:** The team can do system testing and come out with different kind of test cases to ensure the prototype work as intended. Also, the team can share the website link to NUS chat group to let students/staff to test out and get feedback on the user experience. 
 
@@ -264,6 +201,8 @@ Response: Thanks for the kind words! We did include the objectives for the testi
 **Suggestion:** For README, the information is sufficient but too scattered because there are too many links to direct to. We need to open many tabs to view the information. For video, we think that the backend code is too small to see.
 
 Response: We are going to include everything in a single README page this time! We will try to rerecord the video when we are done with the documentation.
+
+Response to all the reviews not included here: Again, thank you for your time spent in reviewing our project! We have made alterations to our product and README in accordance to the reviews given.
 
 # Project Log 
 
