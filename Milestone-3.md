@@ -247,15 +247,15 @@ For Quality Assurance, we have chosen to utilise unit and integration testing. W
 | Action | Expected Result | Result |
 | ------ | --------------- | :-------:|
 | User pick a suggestion mode | The suggestions are fetched on front-end side | ✔️ |
-| User swipes right | The cards retain in the recommendation card deck | :heavy_check_mark: |
-| User swipes left | The cards disappear from the recommendation card deck | :heavy_check_mark: |
-| User swipes right at the last card of the deck | If there is only one swiped right dish then a prompt will appear asking if this is the final dish choice. Else the previously swiped right cards will reappear| :heavy_check_mark: |
-| User swipes left at the last card of the deck | If there is only one swiped right card then a prompt will appear along with that card asking if this is the final dish choice. <br><br> Else if there is no swiped right card then a prompt will appear to inform that there is no suggestion available. <br><br> Else the prviously swiped right cards will reappear| :heavy_check_mark: |
-| User attempts to swipe up and down | These gestures are not registered and the card returns back in its original position | :heavy_check_mark: |
-| User swipes in valid direction | The card flies away from the screen | :heavy_check_mark: |
-| User presses on the Swipe Left button | The card flies to the left side of the screen | :heavy_check_mark: |
-| User presses on the Swipe Right button | The card flies to the right side of the screen | :heavy_check_mark: |
-| User finishes the session | Either the card which contains the chosen dish or an "apology" page appears | :heavy_check_mark: | 
+| User swipes right | The cards retain in the recommendation card deck | ✔️ |
+| User swipes left | The cards disappear from the recommendation card deck | ✔️ |
+| User swipes right at the last card of the deck | If there is only one swiped right dish then a prompt will appear asking if this is the final dish choice. Else the previously swiped right cards will reappear| ✔️ |
+| User swipes left at the last card of the deck | If there is only one swiped right card then a prompt will appear along with that card asking if this is the final dish choice. <br><br> Else if there is no swiped right card then a prompt will appear to inform that there is no suggestion available. <br><br> Else the prviously swiped right cards will reappear| ✔️ |
+| User attempts to swipe up and down | These gestures are not registered and the card returns back in its original position | ✔️ |
+| User swipes in valid direction | The card flies away from the screen | ✔️ |
+| User presses on the Swipe Left button | The card flies to the left side of the screen | ✔️ |
+| User presses on the Swipe Right button | The card flies to the right side of the screen | ✔️ |
+| User finishes the session | Either the card which contains the chosen dish or an "apology" page appears | ✔️ | 
 
 ## Location listing page
 The user should be able to see every stalls with their respective menus in NUS with the chosen sorting order.
@@ -290,6 +290,11 @@ We would also like to acknowledge that there are several limitations that arise 
 This really slowed down the progress of the project as we have to ensure that every time a new change is committed, we would not have any more bugs. Luckily the components of our application are mostly compartmentalize hence the testing of the components are usually done in a very narrow scope.
 
 # Software Security Measures
+## Firebase authentication
+By setting up Firebase rules to only allow authenticated requests and hide the API keys, we disallow any access to the Firebase storage/Firestore which stores the data of users. Users are only allowed to edit their own profiles/delete their own account. 
+Firebase authentication abstracts the proper hashing of password and other security measures for a database. 
+
+## Backend database
 
 # Responses to Milestone Evaluations
 We have compiled a list of suggestions from the previous milestone reviews we want to respond. We are grateful for the time spent by the other groups and our advisor to review our project. While there are a lot of interesting features suggested to enhance the user experience of our application, we do not have enough time to implement all of it. Although we did not respond to the reviews previously, we did take all of those into consideration when we discuss the goals in Milestone 3.
