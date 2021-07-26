@@ -87,7 +87,7 @@ The profile page for a logged in user. A user can control their account from thi
    * Shows stall visit history
    * Show comments and reviews made by user in timeline
 
-We want to enable the user to see their favorite stalls and previous reviews here.
+We want to enable the user to see their favorite stalls and previous reviews here. The rest follows what is needed in a profile page of any web application
 
 Navigation for both non signed in and signed in users is handled by the [React Router library](https://reactrouter.com/).
 
@@ -140,6 +140,15 @@ The diagram also gives an idea of what fields are available in each model.
 
 Initially, we intended to have a `user` model that contains a `likes` and `ratedItems` field to model the relation between liked/rated items and a user. However, deep nesting is difficult to work with using mongoose/mongoDB, and might not be the right mindset to have when using a non-relational database. As such, we have a `Likes` and `Ratings` model with relevant fields to represent a "Like" and a "Rating", even though such things might be unnecessary in a relational database.
 
+# Feature Limitations
+## Laptop/PC design
+While we initially had plans to design for both laptop and mobile users, we could only afford the time to do a thorough frontend UI implementation for our mobile interface. Consequently, our current laptop/PC interface is a "bigger" version of a mobile/tablet website design.
+
+We did have enough time to develop the wireframes for the desktop version. Unfortunately, due to time constraints, we did not have enough time to implement everything we planned out. 
+
+You can view the design and wireframes of the desktop version [here](https://drive.google.com/file/d/19u9SFVUToMOb9KSK-8seVlkzIgkuH1vK/view?usp=sharing)
+ 
+## Insufficient time to implement features
 # Software Engineering Practices
 This section outlines the tools that the team is currently employing that adheres to some of the industry best practices.
 
