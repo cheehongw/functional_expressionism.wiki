@@ -10,3 +10,6 @@ https://github.com/cheehongw/functional_expressionism/wiki/Milestone-1
 
 # View Milestone 2 here:
 https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2
+
+# View Milestone 3 here:
+https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3
