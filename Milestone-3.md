@@ -373,17 +373,20 @@ You can view the commit log of the two repos here:
 |22.|Merging components and CSS for I’m feeling lucky page| 27 - 28 June | 0 | 10 | Applied the library for the designed cards, add a dummy list to test the animations, added buttons for swiping left and right for PC users with basic CSS |
 |23.|Improve look of index page|28 June|3|1|Closes issue.|
 |24.| Routing redesign and implementing GET API endpoints for locations, stalls and dishes| 30 June - 5 July | 30 | 0 | |
-|25.| Connect Location List to backend API | 7 July | 6 | 0 | |
-|26.| Implement frontend routing between LocationList -> StallList| 9 July | 3 | 0 | |
-|27.| Refactor frontend code/ code review | 9 - 10 July | 6 | 0 | Code cleanup and improve functionality of some frontend components |
-|28.| Add loading screen for location page| 11 July | 1 | 0 | Closes issue #8 |
-|29.| Implement UI for StallList and Preview page| 13 - 15 July | 10 | 0 | Closes issues #2 #3|
-|30.| Squash bugs | 16 -17 July | 3 | 0 | |
-|31.| Implement Stall landing page| 17 July| 7 | 0 | Closes issue #4 |
-|32.| Implement routes for handling likes | 19 - 22 July | 6 | 0 | Researched and implemented authentication middleware and database design for handling likes
-|33.| Connect favorite functionality with backend | 22 July | 4 | 0 | Fixed bug as well |
-|34.| Implement routes for rating system | 23 July| 3 | 0 | Much faster after implementing like system |
-|35.| Add route to GET list of likes made by user | 24-25 July | 6 | 0 | |
+|25.| Learning the basics of Linux, MongoDB and NodeJS | 30 June - 7 July | 0 | 20 | |
+|26.| Improving the overall UI of the web application | 7 July - 27 July | 0 | 60 | Closes issue #6, implements and tests different UI for the Tinder suggestion cards, choosing the overall color palette of the web application, refining the mobile version of the suggestion page.
+|27.| Connect Location List to backend API | 7 July | 6 | 0 | |
+|28.| Implement frontend routing between LocationList -> StallList| 9 July | 3 | 0 | |
+|29.| Refactor frontend code/ code review | 9 - 10 July | 6 | 0 | Code cleanup and improve functionality of some frontend components |
+|30.| Add loading screen for location page| 11 July | 1 | 0 | Closes issue #8 |
+|31.| Implement UI for StallList and Preview page| 13 - 15 July | 10 | 0 | Closes issues #2 #3|
+|32.| Squash bugs | 16 -17 July | 3 | 0 | |
+|33.| Implement Stall landing page| 17 July| 7 | 0 | Closes issue #4 |
+|34.| Implement routes for handling likes | 19 - 22 July | 6 | 0 | Researched and implemented authentication middleware and database design for handling likes
+|35.| User testing | 22 July - 26 July | 0 | 10 | Conduct user testing via form or informal session to further improve the UI. 
+|36.| Connect favorite functionality with backend | 22 July | 4 | 0 | Fixed bug as well |
+|37.| Implement routes for rating system | 23 July| 3 | 0 | Much faster after implementing like system |
+|38.| Add route to GET list of likes made by user | 24-25 July | 6 | 0 | |
 
 
 
