@@ -3,6 +3,24 @@
 
 ## [Milestone 3](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3)
 
+* [System Design](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#system-design)
+  * [Front-end Design](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#front-end-design)
+  * [Back-end Design](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#back-end-design)
+* [Feature Limitations](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#feature-limitations)
+* [Software Engineering Practices](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#software-engineering-practices)
+* [Quality Assurance](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#quality-assurance)
+  * [Integration Testing (front-end)](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#integration-testing-front-end)
+  *  [Backend API Tests](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#backend-api-tests)
+  * [Testing Limitations](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#testing-limitations)
+
+* [Software Security Measures](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#software-security-measures)
+
+* [Project Log](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-3#project-log)
+
+
+
+
+
 ## [Milestone 2](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2)
 * [Background](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#Background)
 * [Prototype](https://github.com/cheehongw/functional_expressionism/wiki/Milestone-2#Prototype)
