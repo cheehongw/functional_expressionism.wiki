@@ -323,9 +323,14 @@ Firebase authentication abstracts the proper hashing of password and other secur
 
 ## Backend authentication 
 
-Certain endpoints such as those for likes and ratings are user-centric and hence authentication is required as well. Typically, authentication and user creation is handled on the backend for most applications. However, since we had implemented firebase authentication on the frontend before embarking on our backend, any user request from the frontend has to be identified and authenticated. Thankfully, firebase offers an [`idToken`](https://firebase.google.com/docs/auth/admin/verify-id-tokens) feature that allows us to do just that. By attaching this `idToken` in the `Authorization` header of a HTTP request, only users logged in on our frontend can use these user exclusive functions.
+Certain endpoints such as those for likes and ratings are user-centric and hence authentication is required as well. Typically, authentication and user creation is handled on the backend for most applications. However, since we had implemented firebase authentication on the frontend before embarking on our backend, any user request from the frontend has to be identified and authenticated. Thankfully, firebase offers an [`idToken`](https://firebase.google.com/docs/auth/admin/verify-id-tokens) feature that allows us to do just that. By attaching this `idToken` in the `Authorization` header of a HTTP request, only users logged in on our frontend can use these user-exclusive functions.
 
-By appending an Express middleware whose sole purpose is to contact firebase and verify that an `idToken` is legit, we can specify which endpoints must be an au
+By appending an Express middleware whose sole purpose is to contact firebase and verify that an `idToken` is valid, we can specify which endpoints require authentication and hence user-centric.
+
+## Backend Cache-control
+
+Another security feature present on our backend is the usage of cache-control. As we are using a free Heroku server, we are rate-limited and we do not want users to flood our server with unnecessary network requests. Data that is rarely updated is suitable for caching, and our website has a lot of such data. For example, the lists of locations, stalls and their respective dishes are rarely updated, and could benefit from being cached. As such, we have attached a `cache-control` header in our response object through the use of a custom Express middleware, which tells the browser to use the cached data if the data that was cached is still 'fresh'.
+
 
 # Security Vulnerabilities
 ## Spamming of rubbish data and password reset emails
