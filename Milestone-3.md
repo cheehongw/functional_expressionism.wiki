@@ -380,6 +380,7 @@ You can view the commit log of the two repos here:
 |29.| Refactor frontend code/ code review | 9 - 10 July | 6 | 0 | Code cleanup and improve functionality of some frontend components |
 |30.| Add loading screen for location page| 11 July | 1 | 0 | Closes issue #8 |
 |31.| Implement UI for StallList and Preview page| 13 - 15 July | 10 | 0 | Closes issues #2 #3|
+|32.| Adding the illustration images for the missing dish images, correct inconsistencies in the database | 14 - 15 July | 0 | 5 | |
 |32.| Squash bugs | 16 -17 July | 3 | 0 | |
 |33.| Implement Stall landing page| 17 July| 7 | 0 | Closes issue #4 |
 |34.| Implement routes for handling likes | 19 - 22 July | 6 | 0 | Researched and implemented authentication middleware and database design for handling likes
