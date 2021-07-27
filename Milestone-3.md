@@ -317,11 +317,15 @@ We would also like to acknowledge that there are several limitations that arise 
 This really slowed down the progress of the project as we have to ensure that every time a new change is committed, we would not have any more bugs. Luckily the components of our application are mostly compartmentalize hence the testing of the components are usually done in a very narrow scope.
 
 # Software Security Measures
-## Firebase authentication
+## Firebase authentication (Frontend)
 By setting up Firebase rules to only allow authenticated requests and hide the API keys, we disallow any access to the Firebase storage/Firestore which stores the data of users. Users are only allowed to edit their own profiles/delete their own account. 
 Firebase authentication abstracts the proper hashing of password and other security measures for a database.
 
-## Backend database 
+## Backend authentication 
+
+Certain endpoints such as those for likes and ratings are user-centric and hence authentication is required as well. Typically, authentication and user creation is handled on the backend for most applications. However, since we had implemented firebase authentication on the frontend before embarking on our backend, any user request from the frontend has to be identified and authenticated. Thankfully, firebase offers an [`idToken`](https://firebase.google.com/docs/auth/admin/verify-id-tokens) feature that allows us to do just that. By attaching this `idToken` in the `Authorization` header of a HTTP request, only users logged in on our frontend can use these user exclusive functions.
+
+By appending an Express middleware whose sole purpose is to contact firebase and verify that an `idToken` is legit, we can specify which endpoints must be an au
 
 # Security Vulnerabilities
 ## Spamming of rubbish data and password reset emails
