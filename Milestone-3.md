@@ -56,6 +56,7 @@ This feature remains the core of our website. It provides the information visito
 
 This feature allows users to have a detailed list of every single dish in NUS and their respective reviews. Knowing the reviews and getting the latest image of the dish via the contribution system implemented here helps the user make more informed decision of what to eat today. The user can decide on what to eat before coming to the stall, hence saving a lot of queueing time and increasing the chance of finding a delicious dish. 
 
+
 ### Dish suggestion
 
 This page aims to serve suggestions to the user when they have no idea what to each. It offers a Tinder-like layout for users to choose among a set of options presented to them. Users can: 
@@ -91,7 +92,7 @@ We want to enable the user to see their favorite stalls and previous reviews her
 
 Navigation for both non signed in and signed in users is handled by the [React Router library](https://reactrouter.com/).
 
-The page is designed using [Material-UI](https://material-ui.com/) and the library to support the card swiping in the I'm feeling lucky page is from the [react-tinder-card library](https://www.npmjs.com/package/react-tinder-card)
+The page is designed using [Material-UI](https://material-ui.com/) and the library to support the card swiping in the Suggestions page is from the [react-tinder-card library](https://www.npmjs.com/package/react-tinder-card)
 
 ## Back-end design
 
@@ -147,8 +148,23 @@ While we initially had plans to design for both laptop and mobile users, we coul
 We did have enough time to develop the wireframes for the desktop version. Unfortunately, due to time constraints, we did not have enough time to implement everything we planned out. 
 
 You can view the design and wireframes of the desktop version [here](https://drive.google.com/file/d/19u9SFVUToMOb9KSK-8seVlkzIgkuH1vK/view?usp=sharing)
+
+## Stall and dishes database incomplete
+Due to COVID-19 restrictions, we are not able to get every single menu of food stalls around NUS. Also another problem is that it is impossible (even without COVID restrictions) to gather a complete set of every dish image because it requires us to have images from people who actually try the dishes out. A workaround solution to this issue is to implement a `Contributions` system to let the users contribute dish images and dish prices. 
+
+Instead of the actual dish images at the food stalls, we add in the illustration images of that dish at other locations so users on UX testing can feel more like they were using an actual web application which listed out every stalls in NUS.
+
+## Location feature limitations
+The update of the stall opening and closing hour is not implemented yet.
+ 
+## Suggestion feature limitations
+There are bugs in the suggestion feature front-end where if the user refreshes the site immediately after getting the 7 suggestions, the suggestions listed are the same and in the same order. To actually get different suggestion, one can view the website on a different device or use Incognito mode on browsers. This is mainly due to the browser deciding that the suggestion page does not need any rerendering and thus the fetch function which runs when the page is rendered does not run, hence there is no chance of updating the food suggestion.
+
+Also, this suggestion does not remember the dishes the users previously picked yet. We were planning to introduce a `Freshness` metric, which is the latest time that the user pick that particular dish. If the dish was picked in a week's time, it will have a really low (even negative) `Freshness` score. 
  
 ## Insufficient time to implement features
+As Orbital is only a three months project, we did not have enough time to implement the Rating, Review and Contribution System that we had hoped to implement. 
+
 # Software Engineering Practices
 This section outlines the tools that the team is currently employing that adheres to some of the industry best practices.
 
@@ -276,8 +292,10 @@ User sorts by distance, and allows browser to access location| List sorts, and t
 User selects sorting choice from the drop down menu| Drop down menu base changes text to user choice when closed| ✔️ 
 
 ## User acceptance testing
-After the prototype of Tinfood is ready, acceptance testing was conducted. The sample size for the acceptance testing is around 20, mainly composed of NUS students.
+After the prototype of Tinfood is ready, acceptance testing was conducted. The sample size for the acceptance testing is around 15, mainly composed of NUS students. The rating and feedback we got on the form, and also from our informal UX testing with our friends have helped us a lot in refining the UI of the web application.
+
 You can view the form (and feel free to give us feedback too) at this [link](https://forms.gle/oFEbWjLRP16mHkHV8)
+
 
 ## Backend API Tests
 
